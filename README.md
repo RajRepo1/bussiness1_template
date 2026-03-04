@@ -45,4 +45,4 @@ DELETE /tickets/{id}
 ## Author
 
 Developed by Raj  
-GitHub: https://github.com/RajRepo1/telecom-ticket-management-system.git
+GitHub: https://github.com/paulsonraj/telecom-ticket-management-system.git
